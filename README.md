@@ -20,6 +20,10 @@ The school tracked fees and expenses in separate spreadsheets, so management cou
 
 Slicers let users filter by **class** and **date range**.
 
+## 🗂️ Data
+
+`Receipt Export 260916-260917_20260917085009.csv` is **sample data** in the same format as a school fee receipt export. It contains no real student or payment records.
+
 ## 🛠️ Tools
 
 | Tool | Used for |
